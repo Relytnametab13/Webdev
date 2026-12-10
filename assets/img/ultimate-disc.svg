@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="title description">
+  <title id="title">Ultimate frisbee field</title>
+  <desc id="description">A flying disc arcs above a green field with mountain peaks in the distance.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#214e49"/>
+      <stop offset="1" stop-color="#78a88a"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#74a76f"/>
+      <stop offset="1" stop-color="#2e6a56"/>
+    </linearGradient>
+    <linearGradient id="disc" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8d77f"/>
+      <stop offset="1" stop-color="#e79b47"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="470" rx="26" fill="url(#sky)"/>
+  <circle cx="570" cy="90" r="44" fill="#d7ed9b" opacity=".8"/>
+  <path d="M0 279 150 112l98 104 104-139 152 202 94-112 122 131v172H0Z" fill="#49796c"/>
+  <path d="m248 216 104-139 55 73-36-14-20 27-25-11-25 34-22-9-24 39Z" fill="#d2dfc8" opacity=".8"/>
+  <path d="M0 300c140-31 237-10 355 16s226 41 365-8v162H0Z" fill="url(#field)"/>
+  <path d="M55 362h610M95 324v118m530-118v118" fill="none" stroke="#d8edc3" stroke-width="3" opacity=".55"/>
+  <path d="M100 385c133 18 261 23 389 1" fill="none" stroke="#d8edc3" stroke-width="2" stroke-dasharray="8 12" opacity=".5"/>
+  <path d="M174 114c66-45 140-53 218-29" fill="none" stroke="#e9f4d0" stroke-linecap="round" stroke-width="4" stroke-dasharray="2 13" opacity=".8"/>
+  <g transform="translate(405 93) rotate(-17)">
+    <ellipse cx="0" cy="0" rx="82" ry="25" fill="#173c36" opacity=".28" transform="translate(5 11)"/>
+    <ellipse cx="0" cy="0" rx="82" ry="25" fill="url(#disc)" stroke="#fff0b8" stroke-width="3"/>
+    <ellipse cx="0" cy="0" rx="57" ry="14" fill="none" stroke="#fff0b8" stroke-width="2" opacity=".8"/>
+    <path d="M-20 0h40" stroke="#fff0b8" stroke-linecap="round" stroke-width="3" opacity=".9"/>
+  </g>
+  <path d="M0 300c140-31 237-10 355 16s226 41 365-8" fill="none" stroke="#b3d594" stroke-width="3" opacity=".65"/>
+</svg>
